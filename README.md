@@ -1,5 +1,7 @@
 # Clippy
 
+**Entirely made by Claude**  
+
 A Chrome extension that overlays a clip selector directly on YouTube's video player.  
 Drag the start/end handles, preview the exact segment, then download as MP4 or MP3 via a local `yt-dlp` server that starts automatically at login.
 
